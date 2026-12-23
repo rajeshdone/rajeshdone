@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=SOC+Analyst+%7C+Detection+Engineer;Splunk+%7C+MITRE+ATT%26CK+%7C+Threat+Detection;Sentinel+%7C+Defender+%7C+Wazuh+%7C+Qualys+VMDR;Building+Multi-VM+SOC+Homelabs)](https://git.io/typing-svg)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=rajeshdone&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/rajeshdone)
-[![Portfolio](https://img.shields.io/badge/Portfolio-rajesh--inky.vercel.app-70a5fd?style=flat-square&logo=vercel&logoColor=white)](https://rajesh-inky.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rajesh--inky.vercel.app-0F766E?style=flat-square&logo=vercel&logoColor=white)](https://rajesh-inky.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rajesh105-0077B5?style=flat-square&logo=linkedin&logoColor=white)](http://linkedin.com/in/rajesh105)
 [![Email](https://img.shields.io/badge/Email-rajeshrajendran105%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rajeshrajendran105@gmail.com)
 
@@ -251,7 +251,7 @@ print(me.motto())
 
 *"A defender who thinks like an attacker is the hardest defender to beat."*
 
-[![Portfolio](https://img.shields.io/badge/rajesh--inky.vercel.app-70a5fd?style=flat-square&logo=vercel&logoColor=white)](https://rajesh-inky.vercel.app)
+[![Portfolio](https://img.shields.io/badge/rajesh--inky.vercel.app-0F766E?style=flat-square&logo=vercel&logoColor=white)](https://rajesh-inky.vercel.app)
 [![GitHub](https://img.shields.io/badge/github.com%2Frajeshdone-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rajeshdone)
 [![LinkedIn](https://img.shields.io/badge/linkedin.com%2Fin%2Frajesh105-0077B5?style=flat-square&logo=linkedin&logoColor=white)](http://linkedin.com/in/rajesh105)
 
