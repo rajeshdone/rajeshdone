@@ -193,13 +193,25 @@ print(me.motto())
 
 ---
 
-## 📊 GitHub Snapshot
+## ⚡ SOC Detection Pipeline
 
 <div align="center">
 
-<a href="https://github.com/rajeshdone">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=rajeshdone&show_icons=true&hide=prs,issues,contribs&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
+![1. Log Ingestion](https://img.shields.io/badge/1._Log_Ingestion-Windows_%7C_Linux_%7C_AWS-0d1117?style=for-the-badge&labelColor=70a5fd&color=0d1117)
+![arrow](https://img.shields.io/badge/→-0d1117?style=for-the-badge)
+![2. SPL Correlation](https://img.shields.io/badge/2._SPL_Correlation-Splunk_%7C_Sentinel-0d1117?style=for-the-badge&labelColor=bf91f3&color=0d1117)
+![arrow](https://img.shields.io/badge/→-0d1117?style=for-the-badge)
+![3. Alert Triage](https://img.shields.io/badge/3._Alert_Triage-TP_%2F_FP_Analysis-0d1117?style=for-the-badge&labelColor=38bdae&color=0d1117)
+![arrow](https://img.shields.io/badge/→-0d1117?style=for-the-badge)
+![4. MITRE Mapping](https://img.shields.io/badge/4._MITRE_Mapping-ATT%26CK_%7C_Kill_Chain-0d1117?style=for-the-badge&labelColor=FF0000&color=0d1117)
+![arrow](https://img.shields.io/badge/→-0d1117?style=for-the-badge)
+![5. Incident Report](https://img.shields.io/badge/5._Incident_Report-L2_Escalation-0d1117?style=for-the-badge&labelColor=70a5fd&color=0d1117)
+
+```text
+[ Windows / Linux / HTTP ] ──▶ [ Splunk Universal Forwarder ] ──▶ [ SPL Detection Rules ]
+                                                                           │
+[ L2 Escalation Report ]  ◀── [ MITRE ATT&CK Triage (TP/FP) ] ◀── [ High-Severity Alert ]
+```
 
 </div>
 
@@ -244,3 +256,5 @@ print(me.motto())
 [![LinkedIn](https://img.shields.io/badge/linkedin.com%2Fin%2Frajesh105-0077B5?style=flat-square&logo=linkedin&logoColor=white)](http://linkedin.com/in/rajesh105)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
