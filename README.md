@@ -20,9 +20,9 @@
 class SOCAnalyst:
     def __init__(self):
         self.name           = "RAJESH R"
-        self.location       = "Bangalore, India"
+        self.location       = "Chennai, India"
         self.degree         = "B.E. CSE (Cyber Security), 2026"
-        self.cgpa           = 8.2
+        self.cgpa           = 8.25
 
         self.stack = [
             "Splunk Enterprise", "SPL",
@@ -217,7 +217,7 @@ print(me.motto())
 
 | Degree | Institution | Year | Score |
 |:-------|:------------|:----:|:-----:|
-| B.E. Computer Science & Engineering (Cyber Security) | J.J. College of Engineering and Technology, Trichy | 2022 – 2026 | 8.2 / 10 CGPA |
+| B.E. Computer Science & Engineering (Cyber Security) | J.J. College of Engineering and Technology, Trichy | 2022 – 2026 | 8.25 / 10 CGPA |
 
 </div>
 
